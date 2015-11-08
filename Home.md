@@ -6,7 +6,9 @@ GeoMeTry is a Mathematica package which can do some simple calculations in Riema
 
 ### Be Aware
 
-This package is only an efficient tool for messy tensor calculations, and may never help users improving skills.
+This package is only an efficient tool for messy tensor calculations, and may never help users improve skills.
+
+---
 
 # Getting Start
 
